@@ -1,75 +1,116 @@
-# Sur-Sansar (Bharat Ke Sur) 🇮🇳 🎵
+<div align="center">
 
-An interactive, immersive web application that allows users to explore the rich, diverse traditional folk and classical music of India. By interacting with a map of the country, users can click on any state or union territory to instantly hear authentic regional music native to that area.
+  <a href="https://satyamkrjha.site">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=720&lines=Explore%20the%20Folk%20%26%20Classical%20Music%20of%20India.;Interactive%20SVG%20Map%20%2B%20Howler.js%20%2B%20Zustand%20%2B%20Supabase.;Built%20by%20Satyam%20Kumar%20Jha." alt="Typing SVG" />
+  </a>
 
-## ✨ Features
+  <br />
 
-- **Interactive SVG Map**: A fully clickable, hover-responsive map of India representing all 36 states and union territories.
-- **Authentic Regional Audio**: Distinct, high-quality folk and classical tracks mapped perfectly to their respective states (e.g., Chhath Puja music in Bihar, Baul Sangeet in West Bengal, Carnatic in Tamil Nadu).
-- **Robust Audio Engine**: Built-in audio player utilizing `Howler.js` with HTML5 audio streaming to ensure smooth playback without overlaps.
-- **Global State Management**: Powered by `Zustand` to coordinate playback state seamlessly between the map clicks and the floating audio player UI.
-- **Modern, Beautiful UI**: Designed with Tailwind CSS v4 and Framer Motion for glassy, premium aesthetics and micro-animations.
+  <a href="https://satyamkrjha.site">
+    <img src="https://img.shields.io/badge/PORTFOLIO-SATYAMKRJHA.SITE-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://senostudio.in">
+    <img src="https://img.shields.io/badge/SENO_STUDIO-SENOSTUDIO.IN-1F2937?style=for-the-badge&logo=googlechrome&logoColor=white" alt="SENO Studio" />
+  </a>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Tech Badge" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="Tech Badge" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="Tech Badge" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tech Badge" />
+  <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Tech Badge" />
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Tech Badge" />
 
-## 🛠️ Tech Stack
-
-- **Framework**: [Next.js](https://nextjs.org/) (App Router), React 19
-- **Styling**: [Tailwind CSS v4](https://tailwindcss.com/)
-- **Animations**: [Framer Motion](https://www.framer.com/motion/)
-- **Audio**: [Howler.js](https://howlerjs.com/)
-- **State Management**: [Zustand](https://github.com/pmndrs/zustand)
-- **Map Data**: `@svg-maps/india`
-- **Database/Backend (Optional)**: [Supabase](https://supabase.com/)
-
----
-
-## 🚀 How We Built It (The Journey)
-
-Building this project involved solving several interesting UI and data challenges:
-
-1. **Map Integration**: We started by integrating `@svg-maps/india` to render the SVG paths. We customized the SVG scaling and applied dynamic Tailwind fill colors to handle hover states and active selections.
-2. **Audio Architecture**: Standard HTML5 `<audio>` tags were prone to overlapping and state-sync issues across components. We implemented `Howler.js` wrapped in a global `Zustand` store so that selecting a new state instantly stops the previous track and smoothly transitions to the new one.
-3. **Data Curation**: We researched and mapped out the most iconic folk/classical musical styles and instruments for all 36 Indian regions in `lib/queries.ts`.
-4. **Automated Audio Scraping**: Finding 36 distinct regional tracks manually would take days. We wrote a custom Node.js script (`download_music.js`) that uses `yt-dlp` to search and fetch public/royalty-free audio tracks directly from SoundCloud based on the curated folk music titles. 
-5. **DRM Handling**: Handled exceptions for states that hit DRM walls (like Uttarakhand and West Bengal) by dynamically mapping them to adjacent cultural regions to ensure the user experience never breaks.
+</div>
 
 ---
 
-## 💻 Getting Started (How to Run This Locally)
+<h2 align="center">✦ What is SUR-SANSAR?</h2>
 
-If you want to build or run this project on your local machine, follow these steps:
+```text
+███████╗██╗   ██╗██████╗       ███████╗ █████╗ ███╗   ██╗███████╗ █████╗ ██████╗ 
+██╔════╝██║   ██║██╔══██╗      ██╔════╝██╔══██╗████╗  ██║██╔════╝██╔══██╗██╔══██╗
+███████╗██║   ██║██████╔╝█████╗███████╗███████║██╔██╗ ██║███████╗███████║██████╔╝
+╚════██║██║   ██║██╔══██╗╚════╝╚════██║██╔══██║██║╚██╗██║╚════██║██╔══██║██╔══██╗
+███████║╚██████╔╝██║  ██║      ███████║██║  ██║██║ ╚████║███████║██║  ██║██║  ██║
+╚══════╝ ╚═════╝ ╚═╝  ╚═╝      ╚══════╝╚═╝  ╚═╝╚═╝  ╚═══╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝
+```
 
-### 1. Prerequisites
-- **Node.js** (v18 or higher)
-- **yt-dlp** (Required if you want to re-run the audio fetcher script to download MP3s). Install via Homebrew: `brew install yt-dlp` or pip: `pip install yt-dlp`.
+> **Sur-Sansar** (*Bharat Ke Sur*) is an interactive cultural discovery platform built with **Next.js**, **Howler.js**, **Zustand**, and **Supabase**. Click any Indian state or union territory on the interactive SVG map to listen to its regional folk and classical music tradition.
 
-### 2. Clone and Install
+---
+
+## 🎯 Core Highlights
+
+| 🗺️ Interactive India Map | 🎵 Howler Audio Engine | 🌐 Community Rooms |
+| :---: | :---: | :---: |
+| Clickable, hover-responsive SVG map powered by `@svg-maps/india` covering states & UTs. | Seamless playback, queue sync, and floating audio controls managed via Zustand. | Synchronized listening rooms (`/community/[roomId]`) backed by Supabase. |
+
+---
+
+## 🛠️ Features
+
+- **Regional Sound Discovery:** Click any state in `IndiaMap` to open `StatePanel` and stream its local musical heritage
+- **Floating Audio Player:** Smooth track transitions and playback state without overlapping streams
+- **Synchronized Community Rooms:** Real-time room hooks (`useRoom`, `usePlayerSync`, `useQueueSync`) for listening together
+- **Automated Track Maintenance:** GitHub Actions workflow (`fetch-music.yml`) and dead-link detector hook
+
+---
+
+## ⚡ Tech Stack
+
+- **Framework:** Next.js (App Router), React, TypeScript
+- **Audio & State:** Howler.js, Zustand
+- **UI & Map:** Tailwind CSS, Framer Motion, Lucide React, `@svg-maps/india`
+- **Backend:** Supabase (`@supabase/supabase-js`)
+
+---
+
+## 🗂️ Project Structure
+
+```text
+SUR-SANSAR/
+├── app/
+│   ├── community/[roomId]/ # Live shared listening rooms
+│   └── page.tsx            # Interactive India map & discovery view
+├── components/
+│   ├── map/                # IndiaMap & StatePath SVG components
+│   ├── panel/              # StatePanel regional info drawer
+│   └── player/             # AudioPlayer controls
+├── hooks/                  # Player sync, queue sync & dead-link hooks
+└── lib/                    # Supabase client & queries
+```
+
+---
+
+## 🚀 Quick Start
+
 ```bash
 git clone https://github.com/sa50tyam11/SUR-SANSAR.git
 cd SUR-SANSAR
 npm install
-```
-
-### 3. Fetch the Audio Files (Important)
-Because audio files are large, you might need to run the fetching script to populate your `public` folder with the state MP3s. 
-```bash
-node download_music.js
-```
-*This will take 3-5 minutes. It searches SoundCloud for authentic regional music and downloads them as `.mp3` files into the `public/` directory.*
-
-### 4. Run the Development Server
-```bash
 npm run dev
 ```
-Open [http://localhost:40009](http://localhost:40009) with your browser to see the result. Click on any state on the map to start listening!
 
 ---
 
-## 📂 Project Structure
+## 👨‍💻 Made By
 
-- `app/` - Next.js App Router pages and layout.
-- `components/map/` - Contains the `IndiaMap.tsx` component handling the interactive SVG.
-- `components/player/` - Contains the `AudioPlayer.tsx` and UI for the playback bar.
-- `store/` - `usePlayerStore.ts` (Zustand store for audio logic).
-- `lib/` - Supabase schemas and the `queries.ts` file containing all the state and track metadata.
-- `public/` - Where all the downloaded `.mp3` files are stored.
-- `download_music.js` - The automation script used to fetch tracks.
+<div align="center">
+
+### **Satyam Kumar Jha**
+*Full-Stack Developer & Founder of SENO Studio*
+
+<a href="https://satyamkrjha.site">
+  <img src="https://img.shields.io/badge/Visit_Portfolio-satyamkrjha.site-6C63FF?style=for-the-badge&logo=safari&logoColor=white" alt="Satyam Kumar Jha Portfolio" />
+</a>
+<a href="https://senostudio.in">
+  <img src="https://img.shields.io/badge/SENO_Studio-senostudio.in-84CC16?style=for-the-badge&logo=sparkles&logoColor=black" alt="SENO Studio" />
+</a>
+<a href="https://github.com/sa50tyam11">
+  <img src="https://img.shields.io/badge/GitHub-sa50tyam11-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+
+---
+
+<sub>Crafted with intention by <a href="https://satyamkrjha.site"><b>Satyam Kumar Jha</b></a> · <a href="https://senostudio.in"><b>SENO Studio</b></a></sub>
+
+</div>
